@@ -1,0 +1,1068 @@
+{
+ "site": "docs",
+ "failures": [],
+ "checks": [
+  {
+   "view": "desktop",
+   "check": "course page shows the course title",
+   "ok": true,
+   "detail": "AE 240\nOrbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "page has a title and a language",
+   "ok": true,
+   "detail": "AE 240 Orbital Mechanics / en"
+  },
+  {
+   "view": "desktop",
+   "check": "one section per chapter",
+   "ok": true,
+   "detail": "6 of 6"
+  },
+  {
+   "view": "desktop",
+   "check": "menu lists every chapter",
+   "ok": true,
+   "detail": "13 links"
+  },
+  {
+   "view": "desktop",
+   "check": "hero: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "hero: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "menu is visible beside the content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "menu link opens its chapter and marks it current",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "contents: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "contents: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "map: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "map: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "timeline: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "timeline: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "chapter cards open",
+   "ok": true,
+   "detail": "4 cards"
+  },
+  {
+   "view": "desktop",
+   "check": "chapter: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "chapter: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "presentation opens on slide 1 with focus on Close",
+   "ok": true,
+   "detail": "{\"counter\":\"1 / 5\",\"focus\":\"presentation-close\",\"dots\":5,\"stage\":true}"
+  },
+  {
+   "view": "desktop",
+   "check": "arrow keys change the slide",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 3: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 3: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 4: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 4: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 5: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "slide 5: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "Escape closes the presentation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson catalogue lists units and lessons",
+   "ok": true,
+   "detail": "4 units, 8 lessons"
+  },
+  {
+   "view": "desktop",
+   "check": "lessons: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lessons: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "search finds a lesson by a word of its title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Gravity and energy / Gravity and energy \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: equations typeset",
+   "ok": true,
+   "detail": "23 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Gravity and energy\",\"maths\":23,\"bad\":0,\"raw\":0,\"code\":2,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":1,\"title\":\"Gravity and energy \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Kepler\u2019s laws and the conic sections / Kepler\u2019s laws and the conic sections \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: equations typeset",
+   "ok": true,
+   "detail": "25 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Kepler\u2019s laws and the conic sections\",\"maths\":25,\"bad\":0,\"raw\":0,\"code\":0,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"Kepler\u2019s laws and the conic sections \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":1}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/two-body/02-kepler-laws.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "The six classical elements / The six classical elements \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md: equations typeset",
+   "ok": true,
+   "detail": "26 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"The six classical elements\",\"maths\":26,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"The six classical elements \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/01-classical-elements.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Kepler\u2019s equation / Kepler\u2019s equation \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md: equations typeset",
+   "ok": true,
+   "detail": "26 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Kepler\u2019s equation\",\"maths\":26,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"Kepler\u2019s equation \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/elements/02-kepler-equation.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "The Hohmann transfer / The Hohmann transfer \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: equations typeset",
+   "ok": true,
+   "detail": "8 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"The Hohmann transfer\",\"maths\":8,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"The Hohmann transfer \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Plane changes / Plane changes \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: equations typeset",
+   "ok": true,
+   "detail": "8 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Plane changes\",\"maths\":8,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"Plane changes \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Patched conics / Patched conics \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md: equations typeset",
+   "ok": true,
+   "detail": "10 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Patched conics\",\"maths\":10,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":2,\"title\":\"Patched conics \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/01-patched-conics.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Launch windows / Launch windows \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md: equations typeset",
+   "ok": true,
+   "detail": "4 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Launch windows\",\"maths\":4,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":45,\"focused\":true,\"pager\":1,\"title\":\"Launch windows \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md: line length is readable",
+   "ok": true,
+   "detail": "45 em wide"
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "lesson #/b/transfers/02-launch-windows.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "Next opens the following lesson of the catalogue",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "notebooks: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "notebooks: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "desktop",
+   "check": "notebook opens in JupyterLite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "course page shows the course title",
+   "ok": true,
+   "detail": "AE 240\nOrbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "page has a title and a language",
+   "ok": true,
+   "detail": "AE 240 Orbital Mechanics / en"
+  },
+  {
+   "view": "mobile",
+   "check": "one section per chapter",
+   "ok": true,
+   "detail": "6 of 6"
+  },
+  {
+   "view": "mobile",
+   "check": "menu lists every chapter",
+   "ok": true,
+   "detail": "13 links"
+  },
+  {
+   "view": "mobile",
+   "check": "hero: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "hero: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "menu is a closed drawer with a button",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "menu drawer fits the screen and reports that it is open",
+   "ok": true,
+   "detail": "{\"fits\":true,\"expanded\":\"true\"}"
+  },
+  {
+   "view": "mobile",
+   "check": "menu link opens its chapter and marks it current",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "contents: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "contents: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "map: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "map: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "timeline: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "timeline: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "chapter cards open",
+   "ok": true,
+   "detail": "4 cards"
+  },
+  {
+   "view": "mobile",
+   "check": "chapter: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "chapter: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "presentation opens on slide 1 with focus on Close",
+   "ok": true,
+   "detail": "{\"counter\":\"1 / 5\",\"focus\":\"presentation-close\",\"dots\":5,\"stage\":true}"
+  },
+  {
+   "view": "mobile",
+   "check": "arrow keys change the slide",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 3: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 3: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 4: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 4: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 5: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "slide 5: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "Escape closes the presentation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson catalogue lists units and lessons",
+   "ok": true,
+   "detail": "4 units, 8 lessons"
+  },
+  {
+   "view": "mobile",
+   "check": "lessons: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lessons: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "search finds a lesson by a word of its title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Gravity and energy / Gravity and energy \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: equations typeset",
+   "ok": true,
+   "detail": "23 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Gravity and energy\",\"maths\":23,\"bad\":0,\"raw\":0,\"code\":2,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":1,\"title\":\"Gravity and energy \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/01-gravity-and-energy.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Kepler\u2019s laws and the conic sections / Kepler\u2019s laws and the conic sections \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: equations typeset",
+   "ok": true,
+   "detail": "25 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Kepler\u2019s laws and the conic sections\",\"maths\":25,\"bad\":0,\"raw\":0,\"code\":0,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"Kepler\u2019s laws and the conic sections \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":1}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/two-body/02-kepler-laws.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "The six classical elements / The six classical elements \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md: equations typeset",
+   "ok": true,
+   "detail": "26 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"The six classical elements\",\"maths\":26,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"The six classical elements \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md (opened): no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/01-classical-elements.md (opened): pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Kepler\u2019s equation / Kepler\u2019s equation \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md: equations typeset",
+   "ok": true,
+   "detail": "26 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Kepler\u2019s equation\",\"maths\":26,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"Kepler\u2019s equation \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/elements/02-kepler-equation.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "The Hohmann transfer / The Hohmann transfer \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: equations typeset",
+   "ok": true,
+   "detail": "8 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"The Hohmann transfer\",\"maths\":8,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"The Hohmann transfer \u00b7 AE 240 Orbital Mechanics\",\"details\":2,\"exercises\":2}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/01-hohmann.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Plane changes / Plane changes \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: equations typeset",
+   "ok": true,
+   "detail": "8 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Plane changes\",\"maths\":8,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"Plane changes \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/manoeuvres/02-plane-change.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Patched conics / Patched conics \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md: equations typeset",
+   "ok": true,
+   "detail": "10 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Patched conics\",\"maths\":10,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":2,\"title\":\"Patched conics \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/01-patched-conics.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md renders with a heading and its own page title",
+   "ok": true,
+   "detail": "Launch windows / Launch windows \u00b7 AE 240 Orbital Mechanics"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md: equations typeset",
+   "ok": true,
+   "detail": "4 equations, 0 errors, 0 left as source"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md: reader marks its place and takes focus",
+   "ok": true,
+   "detail": "{\"h1\":\"Launch windows\",\"maths\":4,\"bad\":0,\"raw\":0,\"code\":1,\"codeFocus\":true,\"current\":\"page\",\"measure\":21,\"focused\":true,\"pager\":1,\"title\":\"Launch windows \u00b7 AE 240 Orbital Mechanics\",\"details\":1,\"exercises\":1}"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md: line length is readable",
+   "ok": true,
+   "detail": "21 em wide"
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "lesson #/b/transfers/02-launch-windows.md: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "Next opens the following lesson of the catalogue",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "notebooks: no sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "notebooks: pictures load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "view": "mobile",
+   "check": "notebook opens in JupyterLite",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -4,3 +4,5 @@ screenshots/
 __pycache__/
 .jupyterlite.doit.db*
 .DS_Store
+# the example keeps a set of preview screenshots
+!teaching-site/example/*/screenshots/
