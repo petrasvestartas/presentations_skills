@@ -1,0 +1,16 @@
+{
+  "jupyter-lite-schema-version": 0,
+  "jupyter-config-data": {
+    "appName": "AE 240 · notebooks",
+    "exposeAppInBrowser": true,
+    "settingsStorageName": "ae240-jupyter-settings",
+    "contentsStorageName": "ae240-jupyter-contents-1",
+    "disabledExtensions": ["@jupyterlab/apputils-extension:announcements"],
+    "settingsOverrides": {
+      "@jupyterlab/notebook-extension:tracker": {
+        "autoStartDefaultKernel": true,
+        "codeCellConfig": { "lineNumbers": true }
+      }
+    }
+  }
+}

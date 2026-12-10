@@ -1,0 +1,6 @@
+node_modules/
+docs/
+screenshots/
+__pycache__/
+.jupyterlite.doit.db*
+.DS_Store

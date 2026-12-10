@@ -1,0 +1,9 @@
+# Generated: the deployment, preview screenshots and build caches
+docs/
+screenshots/
+node_modules/
+.jupyterlite.doit.db*
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

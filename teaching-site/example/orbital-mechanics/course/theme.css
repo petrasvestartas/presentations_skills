@@ -1,0 +1,13 @@
+/* This course's look: only the tokens that differ from website/public/style.css.
+   Chapter colours are set per chapter in data.js. */
+:root {
+  --ink: #12263a;      /* text, hero background, menu button */
+  --muted: #5d6b79;
+  --rule: #d5dde3;
+  --wash: #eef3f6;     /* every second chapter, code blocks */
+  --pink: #b8500f;     /* accent: focus rings, current tab */
+  --deck: #0b6e8f;     /* text colour inside presentations */
+  --kicker: #7fd3ea;   /* organisation line on the hero */
+  --veil: 0.3;         /* the hero picture is already dark */
+}
+.lib { --link: #0b6e8f; }
